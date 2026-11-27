@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday &amp; Cyber Monday Deal Finder 2026</title>
+<meta name="description" content="Bargain Beacon finds and checks real Black Friday and Cyber Monday 2026 deals: every price read today, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">&#9679;</span>
+    <div>
+      <h1>BARGAIN BEACON</h1>
+      <p class="tagline">Black Friday &amp; Cyber Monday 2026 &middot; every deal checked today</p>
+    </div>
+  </div>
+  <p class="dateline">Friday 27 November 2026 &middot; Black Friday is live &middot; Cyber Monday 30 November</p>
+</header>
+
+<section class="stats" id="stats" aria-label="Board summary">
+  <div class="stat"><strong id="stat-deals">30</strong><span>deals checked</span></div>
+  <div class="stat"><strong id="stat-stores">6</strong><span>stores</span></div>
+  <div class="stat"><strong id="stat-cats">10</strong><span>categories</span></div>
+  <div class="stat"><strong id="stat-newlow">4</strong><span>new lows</span></div>
+  <div class="stat"><strong>68%</strong><span>biggest cut</span></div>
+  <div class="stat"><strong>10:00 UTC</strong><span>last checked</span></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <input id="search" type="search" placeholder="Search deals — try &ldquo;airpods&rdquo;, &ldquo;tv&rdquo;, &ldquo;dyson&rdquo;&hellip;" autocomplete="off">
+  <div class="chips" id="cat-chips" role="group" aria-label="Category">
+    <button data-cat="All" class="chip active">All</button>
+    <button data-cat="Audio" class="chip">Audio</button>
+    <button data-cat="TVs" class="chip">TVs</button>
+    <button data-cat="Laptops" class="chip">Laptops</button>
+    <button data-cat="Computing" class="chip">Computing</button>
+    <button data-cat="Gaming" class="chip">Gaming</button>
+    <button data-cat="Wearables" class="chip">Wearables</button>
+    <button data-cat="Smart home" class="chip">Smart home</button>
+    <button data-cat="Kitchen" class="chip">Kitchen</button>
+    <button data-cat="Home" class="chip">Home</button>
+    <button data-cat="Toys" class="chip">Toys</button>
+  </div>
+  <div class="selects">
+    <label>Store
+      <select id="store-filter">
+        <option value="All">All stores</option>
+        <option>Amazon</option>
+        <option>Best Buy</option>
+        <option>Walmart</option>
+        <option>Target</option>
+        <option>Newegg</option>
+        <option>B&amp;H Photo</option>
+      </select>
+    </label>
+    <label>Discount
+      <select id="discount-filter">
+        <option value="0">Any discount</option>
+        <option value="50">50% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="newlow">New lows only</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="verdict">Best verdict first</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="saving">Biggest saving ($)</option>
+      </select>
+    </label>
+  </div>
+  <p class="result-count" id="result-count"></p>
+</section>
+
+<main>
+  <h2 class="section-title" id="grid-title">All deals — biggest discount first</h2>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+</main>
+
+<section class="compare" id="compare" aria-label="Same product, different stores">
+  <h2>Price check: the same product at four stores</h2>
+  <p class="compare-sub">Apple AirPods Pro 3 — checked today, 27 Nov 2026. The cheapest store wins; the dearest is one to skip.</p>
+  <div class="table-wrap">
+  <table class="compare-table">
+    <thead><tr><th>Store</th><th>Price</th><th>Against the cheapest</th></tr></thead>
+    <tbody id="compare-body"></tbody>
+  </table>
+  </div>
+  <p class="compare-source" id="compare-source"></p>
+</section>
+
+<section class="how" aria-label="How we check deals">
+  <h2>How we check a deal</h2>
+  <ol>
+    <li><strong>Read the price.</strong> Every price on this board was read today, 27 Nov 2026, in a deals roundup that names the store — or at the store itself. The source is printed on each card.</li>
+    <li><strong>Do the maths.</strong> The discount is computed from the sale price and the usual price shown together; if the two do not add up, the deal does not go on the board.</li>
+    <li><strong>Give an honest verdict.</strong> <span class="v-newlow">NEW LOW</span> means the lowest price reported for that product. <span class="v-strong">STRONG</span> means a deep cut on a sought-after product. <span class="v-routine">ROUTINE</span> means a small or everyday sale price — buy it if you need it, not for the discount.</li>
+    <li><strong>Confirm at checkout.</strong> Prices move all day on Black Friday. The price at checkout is the price you pay.</li>
+  </ol>
+  <p class="fine">Bargain Beacon is an independent deal finder. It is not affiliated with Amazon, Walmart, Target, Best Buy, Newegg or B&amp;H Photo, and no store paid to be listed. Store names and product names belong to their owners. Prices in US dollars, checked 27 Nov 2026, 10:00 UTC.</p>
+</section>
+
+<footer>
+  <p>Bargain Beacon &middot; Black Friday 27 Nov 2026 &middot; Cyber Monday 30 Nov 2026 &middot; 30 deals &middot; 6 stores &middot; checked today</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
